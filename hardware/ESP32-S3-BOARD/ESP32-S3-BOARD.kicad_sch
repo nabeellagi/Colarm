@@ -1,0 +1,104 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7a860ef8-8454-4054-a94f-29201f81f5c6")
+	(paper "A4")
+	(title_block
+		(title "ESP-32-CUSTOMBOARD")
+		(date "2026-03-26")
+		(rev "1.0")
+		(company "Drin Gurt")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25.4 34.29)
+		(size 38.1 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "24ad36e8-3c9e-4436-a459-5642c678e753")
+		(property "Sheetname" "Block Diagram"
+			(at 25.4 33.5784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BlockDiagram.kicad_sch"
+			(at 25.4 74.2446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32-S3-BOARD"
+				(path "/7a860ef8-8454-4054-a94f-29201f81f5c6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 35.56)
+		(size 43.18 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "afc24379-7e4c-474c-95a3-cba2ad814a6b")
+		(property "Sheetname" "ESP32-S3-Mini"
+			(at 74.93 34.8484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP32S3Mini.kicad_sch"
+			(at 74.93 74.2446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32-S3-BOARD"
+				(path "/7a860ef8-8454-4054-a94f-29201f81f5c6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
