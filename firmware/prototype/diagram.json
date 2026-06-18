@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "author": "Anonymous maker",
+  "author": "Bel",
   "editor": "wokwi",
   "parts": [
     { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
@@ -18,13 +18,14 @@
     [ "esp:RX", "$serialMonitor:TX", "", [] ],
     [ "esp:3V3.1", "display:VCC", "green", [ "h-62.68", "v268.62", "h255.9" ] ],
     [ "esp:GND.1", "display:GND", "black", [ "v95.82", "h202.82" ] ],
-    [ "display:SCK", "esp:12", "blue", [ "v146.8", "h-284.71", "v-191.82" ] ],
-    [ "display:MOSI", "esp:11", "blue", [ "v127.6", "h-351.91", "v-182.22" ] ],
-    [ "display:D/C", "esp:9", "blue", [ "v166", "h-361.5", "v-239.82" ] ],
-    [ "display:RST", "esp:8", "blue", [ "v223.6", "h-390.3", "v-326.22" ] ],
-    [ "display:CS", "esp:10", "blue", [ "v310", "h-409.5", "v-374.22" ] ],
     [ "esp:5", "bz1:2", "red", [ "h-110.68", "v220.62", "h240", "v-316.8" ] ],
-    [ "esp:GND.3", "bz1:1", "black", [ "v134.22", "h-331.43", "v-384" ] ]
+    [ "esp:GND.3", "bz1:1", "black", [ "v134.22", "h-331.43", "v-384" ] ],
+    [ "esp:2", "display:CS", "blue", [ "h33.37", "v-76.98", "h-153.6", "v374.4", "h249.6" ] ],
+    [ "display:RST", "esp:4", "cyan", [ "v105.6", "h-240", "v-287.82" ] ],
+    [ "display:D/C", "esp:1", "blue", [ "v48", "h-134.4", "v-230.22" ] ],
+    [ "display:MOSI", "esp:9", "cyan", [ "v38.4", "h-288.01", "v-115.02" ] ],
+    [ "display:SCK", "esp:7", "blue", [ "v38.4", "h105.59", "v-432", "h-432", "v240.18" ] ],
+    [ "display:LED", "esp:3", "cyan", [ "v76.8", "h-316.81", "v-172.62" ] ]
   ],
   "dependencies": {}
 }

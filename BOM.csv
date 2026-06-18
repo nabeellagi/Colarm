@@ -1,0 +1,18 @@
+Item,Description,Quantity,Unit Price ($),Total Price ($),URL,Running Total ($ with tax)
+XIAO-ESP32-S3-Plus-SMD,Mini ESP32-S3 board,1,19.52,19.52,https://tk.tokopedia.com/ZSQnNcAfY/,19.52
+100nF Capacitor,100nF capacitor for board,3,0.0031,0.0093,https://www.lcsc.com/product-detail/C1525.html?s_z=n_q_C1525&globalKeyword=C1525,19.5293
+10uF Capacitor,10uF capacitor for board,3,0.2109,0.6327,https://www.lcsc.com/product-detail/C440198.html?s_z=n_q_C440198&globalKeyword=C440198,20.162
+10kΩ Resistor,10kΩ Resistor for board,1,0.0012,0.0012,https://www.lcsc.com/product-detail/C25744.html?s_z=n_q_C25744&globalKeyword=C25744,20.1632
+JST B2B-PH-K-S(LF)(SN),2 Pin JST Connector for ESP32-S3 Carrier Board,1,0.7,0.7,https://www.lcsc.com/product-detail/C131337.html?s_z=n_q_C131337&globalKeyword=C131337,20.8632
+JST B8B-PH-K-S(LF)(SN),8 Pin JST Connector for ESP32-S3 Carrier Board,1,0.48,0.48,https://www.lcsc.com/product-detail/C157974.html?s_z=n_q_C157974&globalKeyword=C157974,21.3432
+MAXIM MAX98357AETE+T,Audio amplifier chip,1,1.34,1.34,https://www.lcsc.com/product-detail/C910544.html?s_z=n_q_C910544&globalKeyword=C910544,22.6832
+PCB Price for ESP32-S3 Carrier Board,PCB Printing Price,1,2,2,https://jlcpcb.com/,24.6832
+PCBA Service for ESP32-S3,PCBA assembly service fee,1,17.66,17.66,https://jlcpcb.com/,42.3432
+ILI9341,Main LCD for Colarm,1,7.33,7.33,https://tk.tokopedia.com/ZSQn6ngUv/,49.6732
+JST S8B-PH-K-S(LF)(SN),8 Pin JST Connector for LCD Carrier Board,1,0.1075,0.1075,https://www.lcsc.com/product-detail/C157915.html?s_z=n_q_C157915&globalKeyword=C157915,49.7807
+PCB Price for ILI9341 Carrier Board,PCB Printing Price,1,4,4,https://jlcpcb.com/,53.7807
+PCBA Service for ILI9341,PCBA assembly service fee,1,9.72,9.72,https://jlcpcb.com/,63.5007
+M3x12 mm self tap screw,To attach PCB boards into the enclosure,10,0.0084,0.084,https://tk.tokopedia.com/ZSQnCxvm4/,63.5847
+Connector Mini Micro JST PH2.0 PH 2.0 8Pin,Connecting ESP32-S3 and ILI9341 from their boards,1,0.28,0.28,https://tk.tokopedia.com/ZSQnX8dPR/,63.8647
+Neodymium Magnet 6x3 mm,Making the enclosure easier to attach and detach,8,0.042,0.336,https://tk.tokopedia.com/ZSQnC7Sxn/,64.2007
+ACEIRMC Mini Speaker 3W 8Ohm ,"Audio output, connect to the 2 pin JST",1,2.505,2.505,https://www.amazon.com/ACEIRMC-Loundspeaker-JST-PH2-0-Interface-Electronic/dp/B0BTM1VCBM?th=1,66.7057
